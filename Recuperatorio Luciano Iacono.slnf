@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "Evaluacion_1_Recuperacion.slnx",
+    "projects": [
+      "Evaluacion_1.Back\\Evaluacion_1.Back.csproj",
+      "Evaluacion_1.Consola\\Evaluacion_1.Consola.csproj"
+    ]
+  }
+}
